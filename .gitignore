@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+
+# Public datasets are downloaded locally by torchvision and never committed.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+
+.streamlit/secrets.toml
+
+# Private inputs, credentials and local exports
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.docx
+*.pdf
+*.ipynb
+.ipynb_checkpoints/
+coursework/
+assignment/
+*.zip
+*.pth
+*.pt
+*.joblib
+*.xlsx
+*.csv
